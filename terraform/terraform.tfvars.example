@@ -1,0 +1,11 @@
+# Copy to `terraform.tfvars` (gitignored). NEVER commit real project IDs or secrets.
+
+project_id             = "your-personal-gcp-project-id"
+region                 = "us-east4"
+firestore_location     = "us-east4"
+service_name           = "clubhouse-concierge"
+image_uri              = "us-east4-docker.pkg.dev/your-personal-gcp-project-id/clubhouse-concierge/app:latest"
+vertex_agent_engine_id = ""
+enable_cloud_dlp       = true
+enable_cloud_trace     = true
+allow_unauthenticated  = true

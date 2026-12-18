@@ -1,0 +1,17 @@
+.git
+.gitignore
+.env
+.env.*
+.venv
+.local_data
+.pytest_cache
+.ruff_cache
+__pycache__
+*.pyc
+frontend/node_modules
+frontend/dist
+terraform/.terraform
+terraform/*.tfstate*
+terraform/*.tfvars
+tests
+docs
